@@ -1,0 +1,6 @@
+brilliant_gold = ["#b79962", "#c5ad82", "#d4c1a1", "#e2d6c0", "#f0eadf"]
+confident_maroon = ["#61223b", "#814c5e", "#a17683", "#c1a2ab", "#e0d0d4"]
+seabreze_green = ["#82ccae", "#adddc8", "#d7eee3"]
+wine_red = ["#a60a3d", "#cb6c79", "#e9b5ba"]
+fiery_orange = ["#dc4405", "#ef896b", "#fbc5b5"]
+soil = ["#643335", "#977272", "#cbb6b6"]
